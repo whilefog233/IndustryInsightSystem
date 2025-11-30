@@ -1,0 +1,32 @@
+# 基础
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# 金融数据
+yfinance>=0.2.38
+akshare>=1.14.28
+tushare>=1.4.6        # 如有Pro权限
+
+# 可视化
+plotly>=5.18
+matplotlib>=3.8
+seaborn>=0.13
+
+# 报告生成
+openpyxl>=3.1
+xlsxwriter>=3.1
+jinja2>=3.1
+weasyprint>=62.0      # PDF生成（HTML→PDF）
+
+# 调度与异步
+apscheduler>=3.10
+schedule>=1.2
+aiohttp>=3.9
+
+# 配置与工具
+PyYAML>=6.0
+loguru>=0.7
+python-dotenv>=1.0
